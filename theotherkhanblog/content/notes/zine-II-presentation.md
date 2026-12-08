@@ -4,7 +4,7 @@ lang = ["en"]
 description = ""
 date = "2026-12-07"
 aliases = ["hi"]
-authors = ["Zainab Akhtar, Kirat Pandher"]
+authors = ["Zainab Akhtar"]
 tags = ['Notes']
 enableComments = false
 +++
