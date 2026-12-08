@@ -1,5 +1,5 @@
 +++
-title = "Zine II: Introduction"
+title = "ZII: Introduction"
 lang = ["en"]
 description = ""
 date = "2026-11-12"
