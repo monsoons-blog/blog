@@ -1,5 +1,5 @@
 +++
-title = "ZII: Design Presentation"
+title = "ZII: Notes on Design"
 lang = ["en"]
 description = ""
 date = "2026-12-07"
@@ -26,6 +26,8 @@ This zine is a product of Rumuuz's diverse design, poetic and political sensibil
 
 Designers: Zainab Akhtar, Kirat Pandher  
 Cover Art: Lameesa Mallic
+
+_The cover page, designed by Lameesa Mallic, is inspired by the way birds flock and move through the margins/empty spaces in the sky, creating pockets of movement and stillness._
 
 ---
 
