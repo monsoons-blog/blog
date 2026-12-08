@@ -1,5 +1,6 @@
 +++
-title = "ZII Design Notes"
+title = "ZII: Design Presentation"
+lang = ["en"]
 description = ""
 date = "2026-12-07"
 aliases = ["hi"]
