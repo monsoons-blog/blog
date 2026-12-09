@@ -5,7 +5,7 @@ description = ""
 date = "2026-11-12"
 aliases = ["hi"]
 authors = ["Munshi"]
-tags = ['Poetry']
+tags = ['Notes']
 enableComments = false
 +++
 
