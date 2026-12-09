@@ -1,6 +1,14 @@
 {{ define "main" }}
 
-<section id="single">
+{{- $narrowTags := slice "prose" "notes" "short story" "mazmoon" -}}
+{{- $narrow := false -}}
+{{- range .Params.tags -}}
+  {{- if in $narrowTags (lower .) -}}
+    {{- $narrow = true -}}
+  {{- end -}}
+{{- end -}}
+
+<section id="single"{{ if $narrow }} class="reading"{{ end }}>
     <h1 class="title">{{ .Title }}</h1>
 
     <div class="tip">
@@ -34,14 +42,7 @@
     {{ end }}
 
 
-    {{- $narrowTags := slice "prose" "short story" "mazmoon" -}}
-    {{- $narrow := false -}}
-    {{- range .Params.tags -}}
-      {{- if in $narrowTags (lower .) -}}
-        {{- $narrow = true -}}
-      {{- end -}}
-    {{- end -}}
-    <div class="content{{ if $narrow }} content-narrow{{ end }}">
+    <div class="content">
       {{ .Content }}
     </div>
 
